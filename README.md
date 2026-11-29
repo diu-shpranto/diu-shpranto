@@ -2,6 +2,11 @@
 🔭 Building modern frontend applications using React and Tailwind CSS<br>🤝 Open to collaborating on real-world web projects<br>🌱 Currently learning TypeScript and advanced React architecture<br>💬 Ask me about frontend development and UI/UX design<br>⚡ Passionate about creating clean, responsive, and user-focused interfaces<br>
 
 
+## 🚀 Projects:
+
+- [Portfolio](https://shp-portfolio.netlify.app/) — Personal developer portfolio
+- [ভ্রমণ.কম](https://bhromondotcom.vercel.app/) — Tour packages, destinations and travel companies in Bangladesh
+
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/diu-shpranto ) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:diu.shpranto.edu.bd@gmail.com) 
 
