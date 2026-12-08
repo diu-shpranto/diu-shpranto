@@ -1,5 +1,11 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Md%20Sadek%20Hossain%20Pranto&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=%40diu-shpranto%20%E2%80%A2%20Built%20OrderlinkBD&descAlignY=58&descAlign=50" alt="Md Sadek Hossain Pranto" />
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7C3AED&center=true&vCenter=true&width=500&lines=Built+OrderlinkBD+%E2%80%94+now+live;Frontend+Developer;React+%E2%80%A2+TypeScript+%E2%80%A2+Tailwind+CSS" alt="Typing" />
+</p>
+
 # 💫 About Me:
-🔭 Built OrderlinkBD — a SaaS for Facebook / social-commerce sellers in Bangladesh, now live<br>🤝 Open to collaborating on real-world web projects<br>🌱 Working on OrderlinkBD — landing pages, orders & Google Sheet auto-sync<br>💬 Ask me about frontend development and UI/UX design<br>⚡ Passionate about creating clean, responsive, and user-focused interfaces<br>
+🔭 Built **OrderlinkBD** — a SaaS for Facebook / social-commerce sellers in Bangladesh, now live<br>🤝 Open to collaborating on real-world web projects<br>🌱 Working on OrderlinkBD — landing pages, orders & Google Sheet auto-sync<br>💬 Ask me about frontend development and UI/UX design<br>⚡ Passionate about creating clean, responsive, and user-focused interfaces<br>
 
 
 ## 🚀 Projects:
@@ -27,3 +33,5 @@
 
 ---
 ![Profile views](https://komarev.com/ghpvc/?username=diu-shpranto&color=0e75b6&style=flat)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="" />
