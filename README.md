@@ -1,70 +1,49 @@
-# Hi, I'm Pranto 👋
+# Hi, I'm Md Sadek Hossain Pranto 👋
 
-Software Developer · CSE Student · Product Builder
+**Frontend Developer · Product Builder · CSE Student (Dhaka International University)**
 
-I enjoy building practical digital products, exploring new technologies, and turning ideas into useful software solutions.
+I build practical web products for Bangladeshi businesses — landing pages,
+order systems, and subscription management tools that real sellers use every day.
 
-- 🚀 Building SaaS products and web applications
-- 💡 Interested in software engineering, UI/UX, and product development
-- 🌱 Continuously learning and improving my development skills
-- 🤝 Open to collaboration on meaningful projects
+- 🚀 Building SaaS products under [XolveKart](https://xolvekart.netlify.app/) — Ideas to Innovation
+- 🎯 Focused on clean UI, fast pages, and products that solve one real problem well
+- 🌱 Learning full-stack development: React, TypeScript, Node.js, PostgreSQL
+- 🤝 Open to collaboration and frontend/full-stack opportunities
 
 ---
 
-## Featured Projects
+## Featured Products
 
-| Project | Description |
-|---|---|
-| [OrderLinkBD](https://www.orderlinkbd.xyz/) | SaaS platform for Facebook and social-commerce sellers to create product landing pages and manage orders. |
-| XolveManager | Business management solution for small businesses. |
-| [Bhromondotcom](https://github.com/diu-shpranto/bhromondotcom-public) | Travel platform for discovering tour packages and destinations in Bangladesh. |
-| [XolveKart](https://xolvekart.netlify.app/) | Technology holding company and mother brand focused on software and digital innovation. |
-| [Portfolio](https://shp-portfolio.netlify.app/) | Personal developer portfolio. |
+| Product | What it does | Live |
+|---|---|---|
+| **OrderlinkBD** | No-code product landing pages for Facebook sellers — orders land automatically in the seller's dashboard and Google Sheet | [orderlinkbd.xyz](https://www.orderlinkbd.xyz) |
+| **XolveManager** | Customer, subscription, and sales management for subscription businesses — renewals and accounts in one place | [xolvemanager.vercel.app](https://xolvemanager.vercel.app) |
+| **ভ্রমণ.কম (Bhromondotcom)** | Bangladesh travel guide and tour packages, fully in Bangla | [Showcase repo](https://github.com/diu-shpranto/bhromondotcom-public) |
+| **CodeByXolve** | Developer tools and utilities | — |
+| **XolveKart** | Mother brand behind the products above | [xolvekart.netlify.app](https://xolvekart.netlify.app) |
+
+Showcase repos (screenshots, features, architecture notes):
+[OrderlinkBD](https://github.com/diu-shpranto/orderlinkbd-public) ·
+[XolveManager](https://github.com/diu-shpranto/xolvemanager-public) ·
+[XolveKart](https://github.com/diu-shpranto/xolvekart-public)
 
 ---
 
 ## Tech Stack
 
-### Frontend
+**Frontend:** React · TypeScript · JavaScript · Tailwind CSS · Vite · HTML5 · CSS3
 
-- React
-- TypeScript
-- JavaScript
-- HTML5
-- CSS3
-- Tailwind CSS
+**Backend & Data:** Node.js · Supabase · PostgreSQL · REST APIs
 
-### Backend & Tools
-
-- Supabase
-- Markdown
-- Netlify
-- Vercel
-
----
-
-## GitHub Overview
-
-| | |
-|---|---|
-| Total Stars | 2 |
-| Total Commits (last year) | 59 |
-| Total Contributions | 120 |
-| Current Streak | 1 day |
-| Longest Streak | 3 days |
-| Total PRs | 2 |
-| Total Issues | 0 |
-
-**Most Used Languages:** HTML 52.41%, TypeScript 16.70%, JavaScript 16.45%, CSS 13.88%, C 0.57%
+**Tools & Deploy:** Git · GitHub · Netlify · Vercel
 
 ---
 
 ## Let's Connect
 
-- [LinkedIn](https://linkedin.com/in/diu-shpranto)
-- [Email](mailto:diu.shpranto.edu.bd@gmail.com)
-
----
+- 🌐 Portfolio: [shp-portfolio.netlify.app](https://shp-portfolio.netlify.app/)
+- 💼 LinkedIn: [linkedin.com/in/diu-shpranto](https://linkedin.com/in/diu-shpranto)
+- 📧 Email: diu.shpranto.edu.bd@gmail.com
 
 <p align="center">
   <i>Building ideas into meaningful products, one commit at a time.</i>
